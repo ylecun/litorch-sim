@@ -4,6 +4,18 @@ Native C++17 interface to **Google DeepMind's MuJoCo** physics engine (`src/mujo
 
 ---
 
+## Installation
+
+```bash
+./lipip install mujoco
+# Or install the entire litorch-sim bundle:
+./lipip install gh:ylecun/litorch-sim
+```
+
+For interactive 3D viewing via `MjViewer`, also install `gl3d` (`./lipip install gl3d --sys-deps`).
+
+---
+
 ## Setup & Building
 
 Run the bundled setup helper to download the official MuJoCo C SDK into `.opt/mujoco` and compile `build/liblitorch_mujoco.so`:
@@ -99,7 +111,6 @@ All tensor getters accept an optional dtype (`'float64` default, or `'float32` f
 
 Computes an optimal **Discrete-Time Algebraic Riccati Equation (DARE) LQR** controller directly in PyTorch from MuJoCo's `(sim 'transition-fd)` linearization to balance a 3D Cart-Pole in real time — with live **Impulse Kick**, **Target X** tracking slider, **LQR ON/OFF**, **Double Pendulum**, and **MuJoCo Humanoid** switching.
 
-<!-- doc-nav -->
 ---
 
-← Previous: [CGAL Exact B-Rep CAD](cgal.md) · [Documentation Index](README.md) · Next: [raylib 5.5 Game Engine](raylib.md) →
+← Back to [litorch-sim README](../../README.md)

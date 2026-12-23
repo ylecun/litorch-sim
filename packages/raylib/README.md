@@ -6,6 +6,16 @@ Because **LiTorch owns the main loop**, you get fast 60+ FPS OpenGL 2D/3D render
 
 ---
 
+## Installation
+
+```bash
+./lipip install raylib
+# Or install the entire litorch-sim bundle:
+./lipip install gh:ylecun/litorch-sim
+```
+
+---
+
 ## Installation & Building
 
 Run the one-command setup script to download the official raylib 5.5 Linux SDK into `.opt/raylib` and compile `build/liblitorch_raylib.so`:
@@ -101,9 +111,8 @@ make raylib
 
 ## Demo
 
-See [`examples/simulation-games/raylib_demo.scm`](../examples/simulation-games/raylib_demo.scm) for a full 60 FPS interactive demo combining a 3D PyTorch heightmap terrain, a live GPU-streamed PyTorch plasma texture on a spinning torus knot, 3D mouse ray-picking with PyTorch-synthesized FM audio, a custom GLSL post-processing shader, and a Picture-in-Picture Vision FBO read back as a PyTorch Tensor every frame.
+See [`examples/simulation-games/raylib_demo.scm`](../../examples/simulation-games/raylib_demo.scm) for a full 60 FPS interactive demo combining a 3D PyTorch heightmap terrain, a live GPU-streamed PyTorch plasma texture on a spinning torus knot, 3D mouse ray-picking with PyTorch-synthesized FM audio, a custom GLSL post-processing shader, and a Picture-in-Picture Vision FBO read back as a PyTorch Tensor every frame.
 
-<!-- doc-nav -->
 ---
 
-← Previous: [MuJoCo Physics & Robotics](mujoco.md) · [Documentation Index](README.md) · Next: [Real-Time Audio & MIDI](music.md) →
+← Back to [litorch-sim README](../../README.md)
