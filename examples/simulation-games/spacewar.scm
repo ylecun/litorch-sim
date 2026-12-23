@@ -45,11 +45,15 @@
           ((< x (- PI)) (loop (+ x TWO-PI)))
           (else x))))
 
+(define *script-dir* (let ((f (current-load-file))) (if f (%path-dirname f) ".")))
+
 (define (asset-path name)
-  (let ((p1 (string-append "examples/assets/" name))
+  (let ((p0 (%path-join *script-dir* (string-append "../assets/" name)))
+        (p1 (string-append "examples/assets/" name))
         (p2 (string-append "../assets/" name))
         (p3 (string-append "assets/" name)))
-    (cond ((file-exists? p1) p1)
+    (cond ((file-exists? p0) p0)
+          ((file-exists? p1) p1)
           ((file-exists? p2) p2)
           ((file-exists? p3) p3)
           (else (error "spacewar: missing sprite asset" name)))))
